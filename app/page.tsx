@@ -44,7 +44,7 @@ const linksData: LinkItem[] = [
   {
     title: "Resume",
     description: "View & download my latest resume",
-    href: "https://drive.google.com/file/d/1tu0QenFZIEciDSA0GerFjF4Ck_mbgOTq/view?usp=drive_link",
+    href: "https://drive.google.com/file/d/17pVEIkU_HI6aGlJpenLvc7OtChekYs7p/view",
     iconUrl: "https://ugc.production.linktr.ee/4c06f002-d396-4ce6-a082-39fd1ec50e7e_image.png",
   },
   {
