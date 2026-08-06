@@ -124,7 +124,7 @@ const ProfileCard = () => {
           Bikram Mondal
         </h1>
         <p className="mb-2 text-base font-medium text-[#111827] lg:mb-3 lg:text-lg">
-          Full Stack Web Developer • AIML Engineer • Open Source Contributor
+          <b>Full Stack Web Developer • AIML Engineer • Open Source Contributor</b>
         </p>
         <p className="mx-auto max-w-[540px] text-sm font-normal text-[#111827]/80 lg:max-w-[620px] lg:text-base">
           I love solving problems and building things through code. Programming isn&apos;t just my profession, it&apos;s my passion.
