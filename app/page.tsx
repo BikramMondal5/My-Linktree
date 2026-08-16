@@ -50,13 +50,13 @@ const linksData: LinkItem[] = [
   // {
   //   title: "LeetCode",
   //   description: "View my problem-solving skills",
-  //   href: "https://leetcode.com/u/bikrammondal5",
+  //   href: "",
   //   logoText: "</>",
   // },
   // {
   //   title: "GeeksforGeeks",
   //   description: "View my coding journey",
-  //   href: "https://www.geeksforgeeks.org/profile/codesnip85r2",
+  //   href: "",
   //   iconUrl: "https://ugc.production.linktr.ee/bfbca0fd-fcf7-4e30-84ab-f3b5ad5f4d32_unnamed-removebg-preview.png",
   // },
   {
