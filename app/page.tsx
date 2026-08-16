@@ -47,22 +47,22 @@ const linksData: LinkItem[] = [
     href: "https://drive.google.com/file/d/17pVEIkU_HI6aGlJpenLvc7OtChekYs7p/view",
     iconUrl: "https://ugc.production.linktr.ee/4c06f002-d396-4ce6-a082-39fd1ec50e7e_image.png",
   },
-  {
-    title: "LeetCode",
-    description: "View my problem-solving skills",
-    href: "https://leetcode.com/u/bikrammondal5",
-    logoText: "</>",
-  },
-  {
-    title: "GeeksforGeeks",
-    description: "View my coding journey",
-    href: "https://www.geeksforgeeks.org/profile/codesnip85r2",
-    iconUrl: "https://ugc.production.linktr.ee/bfbca0fd-fcf7-4e30-84ab-f3b5ad5f4d32_unnamed-removebg-preview.png",
-  },
+  // {
+  //   title: "LeetCode",
+  //   description: "View my problem-solving skills",
+  //   href: "https://leetcode.com/u/bikrammondal5",
+  //   logoText: "</>",
+  // },
+  // {
+  //   title: "GeeksforGeeks",
+  //   description: "View my coding journey",
+  //   href: "https://www.geeksforgeeks.org/profile/codesnip85r2",
+  //   iconUrl: "https://ugc.production.linktr.ee/bfbca0fd-fcf7-4e30-84ab-f3b5ad5f4d32_unnamed-removebg-preview.png",
+  // },
   {
     title: "Kaggle",
     description: "Explore my ML projects",
-    href: "https://www.kaggle.com/BikramMondal5",
+    href: "https://www.kaggle.com/bikram37",
     iconUrl: "https://ugc.production.linktr.ee/095d69c6-e573-47a5-9c2e-281a59bfb403_images--3--removebg-preview.png",
   },
 ]
