@@ -14,7 +14,7 @@ A playful, responsive personal LinkTree built with Next.js. It brings together m
 ## 🌟 Features
 
 - 👤 Profile-first landing page with avatar, headline, and short bio
-- 🔗 Quick-access cards for GitHub, LinkedIn, Portfolio, Resume, GeeksforGeeks, LeetCode, and Kaggle
+- 🔗 Quick-access cards for GitHub, LinkedIn, Portfolio, GeeksforGeeks, LeetCode, Google Scholar, and Resume
 - 🖼️ Optimized images with Next.js image handling
 - 🎬 Smooth hover and entrance animations powered by Framer Motion
 - 📱 Responsive layout that works neatly on mobile and desktop
